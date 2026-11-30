@@ -1,4 +1,4 @@
-Ad Fontes 0.4.0: third-party notices
+Ad Fontes 0.4.1: third-party notices
 
 Ad Fontes (the Windows app with its PC service, and the Android app) includes the third-party
 software listed below. Each entry gives the component, its version, its licence and the copyright
